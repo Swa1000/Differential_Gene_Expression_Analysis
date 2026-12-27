@@ -1,0 +1,20 @@
+
+DIFFERENTIAL GENE EXPRESSION ANALYSIS
+
+Dataset: GSE41726
+Platform: GPL6480
+Total samples: 134
+Male samples: 69
+Female samples: 65
+Probes analysed: 41000
+Significant probes (FDR < 0.05): 2161
+Higher expression in males: 959
+Higher expression in females: 1202
+
+Statistical method: Welch's t-test
+Multiple testing correction: Benjamini-Hochberg
+
+Note:
+These are exploratory probe-level findings.
+Potential confounding by tissue and incidence-site
+differences must be considered.
